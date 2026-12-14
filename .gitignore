@@ -7,6 +7,7 @@ __pycache__/
 *.pyc
 .venv/
 venv/
+myenv/
 
 # Jupyter
 .ipynb_checkpoints/
@@ -14,5 +15,12 @@ venv/
 # Editor / OS
 .vscode/
 .DS_Store
-Thumbs.dbmyenv/
+Thumbs.db
+
+# Datasets, scans and outputs (never commit)
 data/
+clean_lines_and_qc/
+pilot_*.pdf
+pilot_*.csv
+*.zip
+*.tgz
