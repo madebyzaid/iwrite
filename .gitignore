@@ -1,0 +1,18 @@
+# Windows download metadata (shows up in WSL)
+*:Zone.Identifier
+*Zone.Identifier
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.dbmyenv/
+data/
